@@ -50,6 +50,14 @@ export const metadata: Metadata = {
     robots: indexingAllowed() ? undefined : { index: false, follow: false },
 };
 
+/* Site name for Google results: the short brand shown above the title. */
+const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: site.name,
+    url: site.url,
+};
+
 /* Business details for search engines. Only facts shown on the site. */
 const businessJsonLd = {
     "@context": "https://schema.org",
@@ -86,6 +94,7 @@ export default function RootLayout({
         >
             <body className="min-h-dvh bg-background text-foreground antialiased">
                 <JsonLd data={businessJsonLd} />
+                <JsonLd data={websiteJsonLd} />
                 <Navbar />
                 {children}
                 <Footer />
