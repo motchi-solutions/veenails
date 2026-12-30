@@ -1,12 +1,18 @@
 # Project context: Vee's Nail Studio website
 
-Read this with [AGENTS.md](AGENTS.md) before every task. This file holds the rules that apply only to this project.
+The shared rules are in [AGENTS.md](AGENTS.md). This file holds the rules that apply only to this project.
 
 ## Project
 
 - Public website for Vee's Nail Studio (`https://www.veenailstudio.ca`): services, pricing, design tiers, gallery, policies, FAQs and testimonials. Booking is a separate app (`veenails-booking`, `https://booking.veenailstudio.ca`).
 - Next.js 16 App Router, React 19, TypeScript, Tailwind CSS, Supabase (read-only public content), Swiper, React Icons. Node 26 (`.nvmrc`).
 - Branch model: develop flow. `develop` deploys to Vercel Preview, `main` to Production.
+
+## Website standard
+
+The platform rules every Motchi website shares (hosting, SEO, analytics, forms, variable names):
+
+@docs/agents/website-standard.md
 
 ## Commands
 
