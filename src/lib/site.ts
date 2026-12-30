@@ -1,4 +1,5 @@
-/* Site identity. Shared Motchi standard (AGENTS.md, "Website standard"). */
+/* Site identity. Shared Motchi standard
+   (docs/agents/website-standard.md). */
 export const site = {
     name: "Vee's Nail Studio",
     /** Production origin. veenailstudio.ca redirects here. */
@@ -11,7 +12,8 @@ export const site = {
     social: ["https://www.instagram.com/vee.nailsstudio", "https://tiktok.com/@vee.nailstudio"],
 } as const;
 
-/* Site URLs and indexing. Shared Motchi standard (AGENTS.md, "Website standard").
+/* Site URLs and indexing. Shared Motchi standard
+   (docs/agents/website-standard.md).
 
    The production origin is set in site.url, so no environment variable is
    needed. SITE_URL (server-only, optional) overrides it, for example for
